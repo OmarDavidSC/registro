@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registro de Filiación - Posta Médica</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <div class="left-panel">
+            <h1>Posta Médica</h1>
+            <p>
+                Sistema de Admisión y Filiación de Pacientes
+            </p>
+
+            <div class="info-box">
+                <h3>Objetivo SMART</h3>
+
+                <ul>
+                    <li><strong>Específico:</strong> Registrar pacientes correctamente.</li>
+                    <li><strong>Medible:</strong> Reducir tiempo de atención.</li>
+                    <li><strong>Alcanzable:</strong> Sistema web fácil de usar.</li>
+                    <li><strong>Relevante:</strong> Mejora la atención médica.</li>
+                    <li><strong>Temporal:</strong> Registro en menos de 5 minutos.</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="right-panel">
+
+            <form class="form-card">
+
+                <h2>Registro de Paciente</h2>
+
+                <div class="form-grid">
+
+                    <div class="input-group">
+                        <label>DNI</label>
+                        <input type="text" placeholder="Ingrese DNI">
+                    </div>
+
+                    <div class="input-group">
+                        <label>Nombres</label>
+                        <input type="text" placeholder="Ingrese nombres">
+                    </div>
+
+                    <div class="input-group">
+                        <label>Apellidos</label>
+                        <input type="text" placeholder="Ingrese apellidos">
+                    </div>
+
+                    <div class="input-group">
+                        <label>Fecha de Nacimiento</label>
+                        <input type="date">
+                    </div>
+
+                    <div class="input-group">
+                        <label>Sexo</label>
+                        <select>
+                            <option>Seleccione</option>
+                            <option>Masculino</option>
+                            <option>Femenino</option>
+                        </select>
+                    </div>
+
+                    <div class="input-group">
+                        <label>Teléfono</label>
+                        <input type="text" placeholder="Ingrese teléfono">
+                    </div>
+
+                    <div class="input-group full-width">
+                        <label>Dirección</label>
+                        <input type="text" placeholder="Ingrese dirección">
+                    </div>
+
+                    <div class="input-group full-width">
+                        <label>Contacto de Emergencia</label>
+                        <input type="text" placeholder="Ingrese contacto">
+                    </div>
+
+                </div>
+
+                <div class="buttons">
+                    <button type="submit" class="btn-primary">
+                        Registrar Paciente
+                    </button>
+
+                    <button type="reset" class="btn-secondary">
+                        Limpiar
+                    </button>
+                </div>
+
+            </form>
+
+        </div>
+
+    </div>
+
+</body>
+
+</html>
